@@ -1,0 +1,32 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #0e0e12;
+  color: #f8f8f8;
+  font-family: "Orbitron", sans-serif;
+  text-align: center;
+}
+
+#ui {
+  position: absolute;
+  top: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+p {
+  font-size: 0.9rem;
+  margin: 0.3rem;
+}
+
+#score {
+  margin-top: 1rem;
+  color: #00ffaa;
+  font-weight: bold;
+}
